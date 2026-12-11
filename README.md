@@ -2,6 +2,8 @@
 
 The 66 interactive statistics slides from [Interactive slides for statistics](https://www.yatawara.com/coursebooks/interactive-slides/) can run inside Google Colab notebooks, in three ways.
 
+Every one of the 66 slides also has its own notebook: click **Open in Colab** on the slide's page in the book, or see [Use the slides in Google Colab](https://www.yatawara.com/coursebooks/interactive-slides/colab.html).
+
 | Notebook | What it does | Open |
 | --- | --- | --- |
 | 1. Show ready-made slides | One line of Python puts any of the 66 slides, working, in a cell | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anjana-yatawara/interactive-slides-colab/blob/main/notebooks/1-show-ready-made-slides.ipynb) |
