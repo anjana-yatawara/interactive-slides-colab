@@ -1,4 +1,6 @@
 <meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@observablehq/inputs@1.0.1/dist/index.css">
+<style>#normal-probabilities form { font-size: 15px; --label-width: 150px; --input-width: 260px; } #normal-probabilities svg { overflow: visible; }</style>
 <!-- Normal probabilities: a plain-JavaScript port of the "Normal probabilities" slide.
      Paste into a Colab cell under %%html, or show it with display(HTML(...)). -->
 <div id="normal-probabilities" style="font-family: system-ui, sans-serif; max-width: 680px"></div>
@@ -37,7 +39,7 @@ function draw() {
   const label = {"Below a": `P(X < ${r2(a.value)})`, "Above a": `P(X > ${r2(a.value)})`, "Between": `P(${r2(lo)} < X < ${r2(hi)})`, "Outside": `P(X < ${r2(lo)} or X > ${r2(hi)})`}[k];
   const grid = Array.from({length: 801}, (_, i) => m - 4.5 * s + 9 * s * i / 800);
   chart.replaceChildren(Plot.plot({
-    width: 640, height: 300, marginLeft: 50,
+    style: {fontSize: "13px"}, width: 640, height: 300, marginLeft: 50,
     x: {label: "x"}, y: {label: "Density"},
     ariaLabel: `Normal curve with mean ${m} and SD ${s}. The area for ${label} is shaded.`,
     marks: [

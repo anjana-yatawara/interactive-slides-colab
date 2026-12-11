@@ -1,4 +1,6 @@
 <meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@observablehq/inputs@1.0.1/dist/index.css">
+<style>#confidence-intervals form { font-size: 15px; --label-width: 150px; --input-width: 260px; } #confidence-intervals svg { overflow: visible; }</style>
 <!-- 100 samples, 100 intervals: a plain-JavaScript port of the "What 95% confidence means" slide.
      Paste into a Colab cell under %%html, or show it with display(HTML(...)). -->
 <div id="confidence-intervals" style="font-family: system-ui, sans-serif; max-width: 680px"></div>
@@ -27,7 +29,7 @@ function draw() {
   });
   const hits = cis.filter(d => d.hit).length;
   chart.replaceChildren(Plot.plot({
-    width: 640, height: 320,
+    style: {fontSize: "13px"}, width: 640, height: 320,
     x: {domain: [32, 68], label: "Score"}, y: {axis: null},
     ariaLabel: `One hundred confidence intervals. ${hits} contain the true mean of 50.`,
     marks: [

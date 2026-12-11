@@ -1,4 +1,6 @@
 <meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@observablehq/inputs@1.0.1/dist/index.css">
+<style>#sample-means form { font-size: 15px; --label-width: 150px; --input-width: 260px; } #sample-means svg { overflow: visible; }</style>
 <!-- Sample means from any population: a plain-JavaScript port of the "Sample means from any population" slide.
      Paste into a Colab cell under %%html, or show it with display(HTML(...)). -->
 <div id="sample-means" style="font-family: system-ui, sans-serif; max-width: 680px"></div>
@@ -35,7 +37,7 @@ function draw() {
   const bins = d3.bin().domain(dom).thresholds(d3.range(41).map(i => dom[0] + width * i))(means);
   const curve = d3.range(201).map(i => dom[0] + (dom[1] - dom[0]) * i / 200);
   popChart.replaceChildren(Plot.plot({
-    width: 640, height: 160, marginLeft: 50,
+    style: {fontSize: "13px"}, width: 640, height: 160, marginLeft: 50,
     x: {label: "One value", domain: [0, pop.hi]}, y: {label: "Population", ticks: []},
     ariaLabel: `${shape.value} population with mean 50`,
     marks: [
@@ -44,7 +46,7 @@ function draw() {
     ]
   }));
   meanChart.replaceChildren(Plot.plot({
-    width: 640, height: 220, marginLeft: 50,
+    style: {fontSize: "13px"}, width: 640, height: 220, marginLeft: 50,
     x: {label: `Mean of ${size}`, domain: dom}, y: {label: "Sample means", ticks: []},
     ariaLabel: `Histogram of 2000 simulated sample means for samples of ${size}, with a normal curve`,
     marks: [
